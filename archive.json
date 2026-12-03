@@ -6653,7 +6653,7 @@
    "artist": "EXO-KASE",
    "type": "1st Mini Album",
    "title": "Waking Up The City",
-   "titleTrack": null,
+   "titleTrack": "Waking Up The City",
    "date": "2026-12-01T18:00:00+09:00",
    "img": "https://kpopofficial.com/wp-content/uploads/2026/11/cover-EXO-KASE-Members-2026.webp",
    "url": "https://kpopofficial.com/album/exo-kase-waking-up-the-city/",
@@ -6675,6 +6675,26 @@
     "https://www.tiktok.com/@weareone.exo_official"
    ],
    "mv": "https://www.youtube.com/watch?v=wWvcqdz_jgE"
+  },
+  {
+   "artist": "Seungmin (Stray Kids)",
+   "type": "Digital Single",
+   "title": "FOR.EVER",
+   "titleTrack": "FOR.EVER",
+   "date": "2026-12-01T18:00:00+09:00",
+   "img": "https://kpopofficial.com/wp-content/uploads/2026/12/cover-Stray-Kids-Seungmin-FOR-EVER.webp",
+   "url": "https://kpopofficial.com/album/seungmin-for-ever/",
+   "tracklist": [
+    "Title – \"FOR.EVER\""
+   ],
+   "links": [
+    "https://x.com/Stray_Kids",
+    "https://www.instagram.com/realstraykids/",
+    "https://www.youtube.com/@StrayKids",
+    "https://www.youtube.com/@JYPEntertainment",
+    "https://www.tiktok.com/@jypestraykids"
+   ],
+   "mv": "https://www.youtube.com/watch?v=iaFyJacajwY"
   },
   {
    "artist": "1VERSE",
