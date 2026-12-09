@@ -1,29 +1,7 @@
 {
- "generated": "2026-12-08T18:20:22+00:00",
+ "generated": "2026-12-09T11:17:04+00:00",
  "source": "https://kpopofficial.com/kpop-comebacks/",
  "entries": [
-  {
-   "artist": "KISS OF LIFE",
-   "type": "Winter Digital Single",
-   "title": "Greedy",
-   "titleTrack": "Greedy",
-   "date": "2026-11-25T18:00:00+09:00",
-   "img": "https://kpopofficial.com/wp-content/uploads/2026/11/cover-KISS-OF-LIFE-Members-GREEDY.webp",
-   "url": "https://kpopofficial.com/album/kiss-of-life-greedy/",
-   "tracklist": [
-    "Title – \"Greedy\"",
-    "Greedy",
-    "December Glow",
-    "Imperfect Christmas"
-   ],
-   "links": [
-    "https://x.com/KISSOFLIFE_S2",
-    "https://www.instagram.com/kissoflife_s2",
-    "https://www.youtube.com/@KISSOFLIFE_official",
-    "https://www.tiktok.com/@kissoflife_official"
-   ],
-   "mv": "https://www.youtube.com/watch?v=9AzCkUyVmdE"
-  },
   {
    "artist": "KIIRAS",
    "type": "2nd Digital Single Album",
@@ -234,6 +212,23 @@
    "title": "UNCHARTED",
    "titleTrack": null,
    "date": "2026-12-09T18:00:00+09:00",
+   "img": "https://kpopofficial.com/wp-content/uploads/2026/01/cover2-1VERSE-Digital-Single-WABIF.webp",
+   "url": "https://kpopofficial.com/album/1verse-uncharted/",
+   "tracklist": [],
+   "links": [
+    "https://x.com/1VERSE_official",
+    "https://www.instagram.com/official1verse/",
+    "https://www.youtube.com/@1VERSE_official",
+    "https://www.tiktok.com/@1verse_official",
+    "https://www.youtube.com/@1VERSE_official/releases"
+   ]
+  },
+  {
+   "artist": "1VERSE",
+   "type": "1st EP",
+   "title": "UNCHARTED",
+   "titleTrack": null,
+   "date": "2026-12-09T18:00:00+09:00",
    "img": "https://kpopofficial.com/wp-content/uploads/2026/01/cover-1VERSE-Digital-Single-WABIF.webp",
    "url": "https://kpopofficial.com/album/1verse-uncharted/",
    "tracklist": [],
@@ -244,6 +239,24 @@
     "https://www.tiktok.com/@1verse_official",
     "https://www.youtube.com/@1VERSE_official/releases"
    ]
+  },
+  {
+   "artist": "oftheblue",
+   "type": "1st Mini Album",
+   "title": "out of the blue",
+   "titleTrack": null,
+   "date": "2027-01-11T18:00:00+09:00",
+   "img": "https://kpopofficial.com/wp-content/uploads/2026/11/cover2-oftheblue-members.webp",
+   "url": "https://kpopofficial.com/album/oftheblue-out-of-the-blue/",
+   "tracklist": [],
+   "links": [
+    "https://x.com/oblu_official",
+    "https://www.instagram.com/oftheblue_official/",
+    "https://www.youtube.com/@oblu_official",
+    "https://www.youtube.com/@JYPEntertainment",
+    "https://www.tiktok.com/@oftheblue_official"
+   ],
+   "mv": "https://www.youtube.com/watch?v=d1AknDUMAE0"
   },
   {
    "artist": "oftheblue",
