@@ -6714,6 +6714,23 @@
    ]
   },
   {
+   "artist": "CLASSy",
+   "type": "Digital Single",
+   "title": "White Lullaby",
+   "titleTrack": null,
+   "date": "2026-12-24T12:00:00+09:00",
+   "img": "https://kpopofficial.com/wp-content/uploads/2026/12/CLASSy-members-White-Lullaby.webp",
+   "url": "https://kpopofficial.com/album/classy-white-lullaby/",
+   "tracklist": [],
+   "links": [
+    "https://x.com/CLASSy_twt_",
+    "https://www.instagram.com/m25_classy/",
+    "https://www.youtube.com/@OFFICIAL_CLASSy",
+    "https://www.tiktok.com/@classy_tiktok_",
+    "https://www.youtube.com/@OFFICIAL_CLASSy/releases"
+   ]
+  },
+  {
    "artist": "oftheblue",
    "type": "1st Mini Album",
    "title": "out of the blue",
@@ -6735,11 +6752,18 @@
    "artist": "ONF",
    "type": "10th Mini Album",
    "title": "NOCTURNE",
-   "titleTrack": null,
+   "titleTrack": "Nocturne",
    "date": "2027-01-11T18:00:00+09:00",
    "img": "https://kpopofficial.com/wp-content/uploads/2026/05/ONF-members-for-comeback.webp",
    "url": "https://kpopofficial.com/album/onf-nocturne/",
-   "tracklist": [],
+   "tracklist": [
+    "Title – \"Nocturne\"",
+    "Nocturne",
+    "Halo After Hours",
+    "Dancin’ on the Flame",
+    "A Story Hidden in the Night",
+    "A Picture of the Night"
+   ],
    "links": [
     "https://x.com/ONF_offcl",
     "https://www.instagram.com/onf_offcl/",

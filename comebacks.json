@@ -1,24 +1,7 @@
 {
- "generated": "2026-12-22T13:57:44+00:00",
+ "generated": "2026-12-22T23:03:32+00:00",
  "source": "https://kpopofficial.com/kpop-comebacks/",
  "entries": [
-  {
-   "artist": "1VERSE",
-   "type": "1st EP",
-   "title": "UNCHARTED",
-   "titleTrack": null,
-   "date": "2026-12-09T18:00:00+09:00",
-   "img": "https://kpopofficial.com/wp-content/uploads/2026/01/cover2-1VERSE-Digital-Single-WABIF.webp",
-   "url": "https://kpopofficial.com/album/1verse-uncharted/",
-   "tracklist": [],
-   "links": [
-    "https://x.com/1VERSE_official",
-    "https://www.instagram.com/official1verse/",
-    "https://www.youtube.com/@1VERSE_official",
-    "https://www.tiktok.com/@1verse_official",
-    "https://www.youtube.com/@1VERSE_official/releases"
-   ]
-  },
   {
    "artist": "1VERSE",
    "type": "1st EP",
@@ -37,22 +20,62 @@
    ]
   },
   {
-   "artist": "oftheblue",
-   "type": "1st Mini Album",
-   "title": "out of the blue",
+   "artist": "CLASSy",
+   "type": "Digital Single",
+   "title": "White Lullaby",
    "titleTrack": null,
-   "date": "2027-01-11T18:00:00+09:00",
-   "img": "https://kpopofficial.com/wp-content/uploads/2026/11/cover2-oftheblue-members.webp",
-   "url": "https://kpopofficial.com/album/oftheblue-out-of-the-blue/",
+   "date": "2026-12-24T12:00:00+09:00",
+   "img": "https://kpopofficial.com/wp-content/uploads/2026/12/cover2-CLASSy-members-White-Lullaby.webp",
+   "url": "https://kpopofficial.com/album/classy-white-lullaby/",
    "tracklist": [],
    "links": [
-    "https://x.com/oblu_official",
-    "https://www.instagram.com/oftheblue_official/",
-    "https://www.youtube.com/@oblu_official",
-    "https://www.youtube.com/@JYPEntertainment",
-    "https://www.tiktok.com/@oftheblue_official"
+    "https://x.com/CLASSy_twt_",
+    "https://www.instagram.com/m25_classy/",
+    "https://www.youtube.com/@OFFICIAL_CLASSy",
+    "https://www.tiktok.com/@classy_tiktok_",
+    "https://www.youtube.com/@OFFICIAL_CLASSy/releases"
+   ]
+  },
+  {
+   "artist": "CLASSy",
+   "type": "Digital Single",
+   "title": "White Lullaby",
+   "titleTrack": null,
+   "date": "2026-12-24T12:00:00+09:00",
+   "img": "https://kpopofficial.com/wp-content/uploads/2026/12/CLASSy-members-White-Lullaby.webp",
+   "url": "https://kpopofficial.com/album/classy-white-lullaby/",
+   "tracklist": [],
+   "links": [
+    "https://x.com/CLASSy_twt_",
+    "https://www.instagram.com/m25_classy/",
+    "https://www.youtube.com/@OFFICIAL_CLASSy",
+    "https://www.tiktok.com/@classy_tiktok_",
+    "https://www.youtube.com/@OFFICIAL_CLASSy/releases"
+   ]
+  },
+  {
+   "artist": "ONF",
+   "type": "10th Mini Album",
+   "title": "NOCTURNE",
+   "titleTrack": "Nocturne",
+   "date": "2027-01-11T18:00:00+09:00",
+   "img": "https://kpopofficial.com/wp-content/uploads/2026/05/cover-ONF-members-for-comeback.webp",
+   "url": "https://kpopofficial.com/album/onf-nocturne/",
+   "tracklist": [
+    "Title – \"Nocturne\"",
+    "Nocturne",
+    "Halo After Hours",
+    "Dancin’ on the Flame",
+    "A Story Hidden in the Night",
+    "A Picture of the Night"
    ],
-   "mv": "https://www.youtube.com/watch?v=d1AknDUMAE0"
+   "links": [
+    "https://x.com/ONF_offcl",
+    "https://www.instagram.com/onf_offcl/",
+    "https://www.youtube.com/@ONF_OFFICIAL",
+    "https://www.tiktok.com/@onf_offcl"
+   ],
+   "mv": "https://www.youtube.com/watch?v=E2q2W51Bjkw"
   },
   {
    "artist": "oftheblue",
@@ -76,11 +99,18 @@
    "artist": "ONF",
    "type": "10th Mini Album",
    "title": "NOCTURNE",
-   "titleTrack": null,
+   "titleTrack": "Nocturne",
    "date": "2027-01-11T18:00:00+09:00",
    "img": "https://kpopofficial.com/wp-content/uploads/2026/05/ONF-members-for-comeback.webp",
    "url": "https://kpopofficial.com/album/onf-nocturne/",
-   "tracklist": [],
+   "tracklist": [
+    "Title – \"Nocturne\"",
+    "Nocturne",
+    "Halo After Hours",
+    "Dancin’ on the Flame",
+    "A Story Hidden in the Night",
+    "A Picture of the Night"
+   ],
    "links": [
     "https://x.com/ONF_offcl",
     "https://www.instagram.com/onf_offcl/",
